@@ -75,6 +75,7 @@ modindex
 monkeypatch
 myproject
 mypy
+mypyc
 namedtuples
 nimerix
 niquests
